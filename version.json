@@ -1,6 +1,6 @@
 {
-  "version": "10.108",
+  "version": "10.109",
   "url": "https://raw.githubusercontent.com/Hani-hub1-dev/residencegate-updates/main/ResidenceGate.exe",
-  "sha256": "34e88f240cbd6089a1de6e67c11ce53b3f6029f07fe45ff263893ccaa7acfc9f",
-  "notes": "حماية القائمة من الفراغ + زر إعادة التحميل · تبسيط نافذة الأجهزة · تقرير الداخلات بعد الغلق · التحديث التلقائي"
+  "sha256": "d470763162bd9039d0ac70c087b6e5661a81b0f0f90472ecd5b07822eabe5bd2",
+  "notes": "إصلاح ظهور خانة البحث وتخطيط الشريط على الشاشات الصغيرة · حذف استيراد USB · تحسينات سابقة"
 }
