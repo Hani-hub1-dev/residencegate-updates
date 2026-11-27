@@ -1,6 +1,6 @@
 {
-  "version": "10.110",
+  "version": "10.111",
   "url": "https://raw.githubusercontent.com/Hani-hub1-dev/residencegate-updates/main/ResidenceGate.exe",
-  "sha256": "5ac82ce651787462df649431cc152e1a5a56dea96f842d73c7dc530578884ade",
-  "notes": "حذف زر المزامنة المكرّر · إصلاح خانة البحث والتخطيط · حذف استيراد USB"
+  "sha256": "a08e1b9f1a1e75a5e4ac314bd458ca07de6dff930097fd0afbee3985b2b56110",
+  "notes": "إضافة رمز QR في ملف العامل وفي السندات الرسمية (رخصة خروج · سند عطلة · استفسار كتابي · مقرر خصم) يظهر عند الطباعة ويعمل بدون إنترنت"
 }
